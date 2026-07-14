@@ -1,18 +1,28 @@
-#logo{
+/* body{
+    margin:0;
+    min-height:100vh;
+    overflow:hidden;
+    background:
+    radial-gradient( circle at center, rgba(59,130,246,.35) 0%, rgba(59,130,246,.18) 20%, rgba(59,130,246,.08) 40%, transparent 70% ), #020617;
+    height: 200vh;
+} */
+
+#logo {
     height: 80px;
 }
 
-nav{
-    background-color: rgb(6, 6, 74);
+nav {
+    background-color: rgb(6, 6, 74, 0.34);
     position: sticky;
 }
 
-nav h1{
+nav h1 {
     font-weight: bold;
 }
 
-#hero{
-    background-color: rgb(0, 18, 132);
+#hero {
+    /* background-color: rgb(0, 18, 132, 0.34); */
+    background: transparent;
     color: white;
     display: flex;
     flex-direction: column;
@@ -22,16 +32,59 @@ nav h1{
     gap: 2vw;
 }
 
-#hero h2, #hero p{
+#hero h2,
+#hero p {
     text-align: center;
 }
 
-#hero h2{
+#hero h2 {
     font-weight: 600;
     text-shadow: 0 0 15px black;
 }
 
-#hero p{
+#hero p {
     font-weight: 300;
     color: rgb(172, 162, 162);
 }
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:#020617;
+    overflow:hidden;
+    position:relative;
+}
+
+#particles{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+}
+
+.particle{
+    position:absolute;
+    border-radius:50%;
+    background:radial-gradient(circle,
+        rgba(255,255,255,.9),
+        rgba(59,130,246,.5),
+        transparent);
+
+    filter:blur(.5px);
+
+    box-shadow:
+        0 0 10px rgba(59,130,246,.8),
+        0 0 20px rgba(59,130,246,.4);
+    animation: fade 3s infinite;
+}
+
+/* @keyframes fade{
+    0%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+} */
